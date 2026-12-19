@@ -1,4 +1,4 @@
-# Automatic Railway Gate (Arduino + Tinkercad)
+# Automatic Railway Gate System
 
 An automatic railway level-crossing gate simulated in Tinkercad Circuits. An ultrasonic sensor detects an approaching train, a servo lowers the gate, and a buzzer and red LED warn road users. When the train has passed, the gate lifts and the green LED comes back on.
 
@@ -68,4 +68,4 @@ The two different thresholds (50 cm to close, 60 cm to open) act as hysteresis, 
 
 ## Author
 
-**ADD_YOUR_NAME**, B.Tech Electronics & Communication Engineering
+**Vedant Jaiswal**, B.Tech Electronics & Communication Engineering
